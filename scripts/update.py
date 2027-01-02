@@ -30,6 +30,7 @@ MVP_PLAYERS = {
     "4278073": "Shai Gilgeous-Alexander",
     "3112335": "Nikola Jokić",
     "3032977": "Giannis Antetokounmpo",
+    "5041939": "Cooper Flagg",
 }
 MVP_FIELDS = ("PTS", "REB", "AST", "STL", "BLK")
 EASTERN = ZoneInfo("America/New_York")
